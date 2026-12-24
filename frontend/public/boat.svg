@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 132" fill="none">
+  <defs>
+    <linearGradient id="light" gradientUnits="userSpaceOnUse" x1="40" x2="260">
+      <stop stop-color="#42dbff" stop-opacity="0"/><stop offset=".33" stop-color="#45ddff"/>
+      <stop offset=".56" stop-color="#b7ddff"/><stop offset=".76" stop-color="#a688ff"/>
+      <stop offset="1" stop-color="#8f74ff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#60ceff" stop-opacity=".72"/><stop offset="1" stop-color="#4161ff" stop-opacity="0"/>
+    </radialGradient>
+    <path id="spark" d="M0-9Q.6-.6 6 0 .6.6 0 9-.6.6-6 0-.6-.6 0-9Z"/>
+  </defs>
+  <ellipse fill="url(#glow)" cx="150" cy="104" rx="116" ry="17" opacity=".56"/>
+  <g stroke="#79beff">
+    <ellipse cx="150" cy="104" rx="41" ry="4.5" opacity=".78"/>
+    <ellipse cx="150" cy="105" rx="73" ry="9" opacity=".45"/>
+    <ellipse cx="150" cy="106" rx="108" ry="16" opacity=".2"/>
+  </g>
+  <g stroke="url(#light)">
+    <path d="M3 104H297" opacity=".35"/>
+    <path d="M40 104H260" stroke-width="1.5"/>
+  </g>
+  <use href="#spark" x="91" y="49" fill="#6feaff"/>
+  <use href="#spark" x="211" y="24" fill="#bcafff"/>
+  <use href="#spark" transform="translate(229 78) scale(.54)" fill="#8b9cff"/>
+  <use href="#spark" transform="translate(114 14) scale(.4)" fill="#50cfff"/>
+  <circle cx="69" cy="73" r="1.5" fill="#529eff"/>
+  <circle cx="198" cy="44" r="1.3" fill="#6ccfff"/>
+</svg>

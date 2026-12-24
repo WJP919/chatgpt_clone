@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 160" fill="none">
+  <defs>
+    <linearGradient id="face" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#52dab3"/><stop offset="1" stop-color="#00957d"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#18b591"/><stop offset=".5" stop-color="#149d7e"/><stop offset=".51" stop-color="#008565"/><stop offset="1" stop-color="#06997c"/>
+    </linearGradient>
+    <path id="tile" d="M100 69Q93 65 100 61L157 31Q164 27 171 31L228 61Q235 65 228 69L171 99Q164 103 157 99Z"/>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#57bf9a" opacity=".32"/>
+    </pattern>
+  </defs>
+  <path fill="url(#dots)" d="M32 0h268v160H32z"/>
+  <g stroke="#65cbac" stroke-linejoin="round">
+    <path d="m29 54 41 21h44m-50 57 47-25h12m73-26 40-22h18l20-11m-69 52h34l40 21M117 59l-31-17H62"/>
+    <g fill="white" stroke-width="2">
+      <circle cx="29" cy="54" r="3"/><circle cx="64" cy="132" r="3"/>
+      <circle cx="274" cy="48" r="3"/><circle cx="279" cy="121" r="3"/><circle cx="62" cy="42" r="3"/>
+    </g>
+    <use href="#tile" y="40" stroke="none" fill="#a4e6d1" opacity=".45"/>
+    <use href="#tile" y="34" fill="#d3f8eb"/>
+    <use href="#tile" y="29" fill="#f5fffb"/>
+    <use href="#tile" y="18" fill="#9be2cb"/>
+    <use href="#tile" y="13" fill="#d4faed"/>
+  </g>
+  <path d="M96.5 58v8q0 3 4 5l56 30q7 4 15 0l56-30q4-2 4-5v-8Z" fill="url(#edge)"/>
+  <use href="#tile" y="-7" fill="url(#face)"/>
+  <path d="m134 61 13-7 16 7-1-15 18 12 12-6" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
